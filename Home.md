@@ -27,7 +27,7 @@
 
 **To define sets, mas, lists in Hibernate**  
 **Association Mappings**  
-* One to one  
+* One to one
 * One to many  
 * Many to one  
 * Many to many
