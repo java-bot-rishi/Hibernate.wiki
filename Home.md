@@ -27,10 +27,10 @@
 
 **To define sets, mas, lists in Hibernate**  
 **Association Mappings**  
-* 1.   1.One to one  
-* 1.   2 One to many  
-* 1.   3 Many to one  
-* 1.   4 Many to many
+* One to one  
+* One to many  
+* Many to one  
+* Many to many
 
 ## 5. Hibernate Caching
 
